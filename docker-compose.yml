@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  teaching-platform:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "3128:3128"
+    restart: unless-stopped
+    environment:
+      - FLASK_ENV=production
